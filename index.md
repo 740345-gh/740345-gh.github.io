@@ -5,3 +5,6 @@ title: Welcome
 # Welcome
 There's not much here. Maybe eventually.
 
+# Guides
+- [Artix VM Install Guide](guides/artix-vm-install-guide.md)
+
