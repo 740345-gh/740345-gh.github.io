@@ -1,0 +1,17 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+header h1:before {
+  content: unset
+}
+
+#main_content h1 {
+  color:#f4bf75
+}
+
+ul li {
+  list-style-image: unset
+}
+

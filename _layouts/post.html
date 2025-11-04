@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+<h1 style="margin-bottom:0">{{ page.title }}</h1>
+<small style="display:inline-block;margin-bottom:20px">{{ page.date | date: "%B %-d, %Y" }}</small>
+
+{{content}}
+
+{% if page.tags %}
+  <small>tags: <em>{{ page.tags | join: "</em> - <em>" }}</em></small>
+{% endif %}
+
